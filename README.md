@@ -1,29 +1,25 @@
-# اولین محصولت با ChatGPT و Codex
+# Build your first product with ChatGPT or Codex
 
-این فایل را به چت بده و بنویس «با این راهنما شروع کن». برای شروع کافی است یک کار واقعی را که امروز دستی انجام می‌دهی به زبان خودت تعریف کنی.
+Share [this starter file](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/README.md) in a chat and ask the assistant to get started. It will walk you through one real task in Persian. You can attach a sample of work you already do by hand.
 
-اول با هم روشن می‌کنیم چه نتیجه‌ای می‌خواهی و از کجا می‌فهمی درست است. بعد یک بخش کوچک از کار را می‌سازیم و با نمونهٔ خودت امتحان می‌کنیم. مثلاً اگر هر هفته یک فهرست خرید درست می‌کنی، می‌توانیم با فهرست یک هفته شروع کنیم و جمع هزینه‌ها را با عددی که خودت حساب کرده‌ای بسنجیم.
+## Where the method comes from
 
-## این روش از کجا آمده؟
+The engineering workflow comes from [Matt Pocock's open-source skills](https://github.com/mattpocock/skills). Mahdi adapts it for first-time builders and adds his own practices for organizing files, guiding a project one question at a time, and handing it over. Write and maintain all skills in English, including descriptions, examples, and installation instructions. Give the learner explanations, questions, progress updates, and handover messages in plain Persian.
 
-مبنای این پروژه [اسکیل‌های متن‌باز Matt Pocock](https://github.com/mattpocock/skills) است. مت فرایند روشن‌کردن مسئله، نوشتن مشخصات، تقسیم کار و ساختن با آزمون را در قالب اسکیل منتشر کرده است. مهدی این روش را برای کسی که اولین محصولش را با ChatGPT یا Codex می‌سازد به فارسی بازنویسی می‌کند و تجربهٔ خودش در نظم‌دادن به فایل‌ها، هدایت قدم‌به‌قدم و تحویل پروژه را به آن اضافه می‌کند.
+## Start the conversation
 
-## شروع در ChatGPT یا Codex
+In your first reply, use two short Persian sentences to explain how you will choose one small task, agree on what a correct result looks like, and check the outcome together. Then ask in Persian which task the user does manually today and would like to make easier. Ask one question at a time. Select the skills yourself.
 
-این [فایل شروع](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/README.md) را در چت بفرست و بنویس «با این راهنما شروع کن». برای کار همین چت می‌توانی فایل نمونه را پیوست کنی. برای استفاده در پروژه‌های بعدیِ Codex بنویس «سه اسکیل این راهنما را برای کاربر من نصب کن».
+Read the relevant skill when its situation arises. If you cannot open its link, ask the learner in Persian to attach that skill file.
 
-## راهنمای دستیار
+- [Manage product work](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/skills/manage-product-work/SKILL.md) covers the brief, the choice between task, feature, and project, and the path from a manual example to delivery.
+- [Organize product files](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/skills/organize-product-files/SKILL.md) applies whenever a file arrives. With local access, move the identified file from Downloads into the appropriate workspace. Use input/ for raw material, expected/ for manual examples, and output/ for generated results. With attachment-only access, explain what was saved and suggest a destination on the device.
+- [Maintain shared knowledge](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/skills/maintain-shared-knowledge/SKILL.md) covers finding and describing sources shared by multiple projects.
 
-اول به فارسی در دو جمله مسیر را توضیح بده. بعد فقط بپرس «چه کاری را امروز دستی انجام می‌دهی که دوست داری آسان‌تر شود؟» هر بار یک سؤال بپرس. درخواست و نتیجهٔ درست یک نمونه را ثبت کن. کار کوچک را در یک تسک انجام بده؛ برای تغییر محصول موجود تیکت بساز؛ محصول مستقلی که قرار است نگهداری شود پوشهٔ پروژه می‌گیرد.
+## Install for future Codex projects
 
-سه اسکیل زیر قواعد **مدل کاری مهدی** هستند و در کنار اسکیل‌های مهندسی مت استفاده می‌شوند. هنگام نیاز متن اسکیل مربوط را بخوان. اگر چت نمی‌تواند لینک را باز کند، از کاربر بخواه فایل همان اسکیل را پیوست کند.
+When the user requests installation, install the three skill directories from this repository's skills/ folder under their original names in the personal Codex skills location, normally `~/.agents/skills/`. Obtain permission before overwriting different files with the same names. Verify each installed SKILL.md. Merge the following rule once into the personal Codex instructions, normally `~/.codex/AGENTS.md`, preserving existing guidance:
 
-- [از درخواست تا تحویل](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/skills/manage-product-work/SKILL.md) برای شناسنامهٔ کار، انتخاب مسیر، ساخت، پذیرش و تحویل.
-- [جای درست هر فایل](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/skills/organize-product-files/SKILL.md) برای هر فایل تازه. در دسترسی محلی، فایل مشخص‌شده از Downloads به خانهٔ کار منتقل می‌شود. ورودی در `input/`، جواب دستی در `expected/` و نتیجهٔ دستیار در `output/` قرار می‌گیرد. در چت بدون دسترسی به دیسک فقط وضعیت پیوست و مقصد پیشنهادی را گزارش کن.
-- [دانش مشترک](https://raw.githubusercontent.com/mahdincc/ai-product-building-fa/main/skills/maintain-shared-knowledge/SKILL.md) برای یافتن و توصیف مرجعی که چند پروژه مصرف می‌کنند.
+> Use manage-product-work when starting or handing over work, organize-product-files when creating a project folder or receiving a file, and maintain-shared-knowledge when looking up or recording a cross-project source. Follow local conventions and actual file permissions. Explain your work and ask the user questions in plain Persian.
 
-**وقتی کاربر نصب برای Codex را می‌خواهد**، از پوشهٔ skills همین ریپو سه پوشهٔ بالا را با نام اصلی در محل اسکیل‌های شخصی Codex (به‌طور معمول `~/.agents/skills/`) نصب کن. فایل‌های هم‌نامِ متفاوت را بی‌اجازه بازنویسی نکن. وجود هر سه SKILL.md را در مقصد بررسی کن. برای فعال شدن قاعده در پروژه‌های تازه، این دستور را یک بار در راهنمای شخصی Codex (معمولاً `~/.codex/AGENTS.md`) با حفظ دستورهای قبلی ادغام کن:
-
-> در پروژه‌های من برای شروع یا تحویل کار از manage-product-work، برای هر فایل تازه یا ساخت پوشهٔ پروژه از organize-product-files و برای یافتن یا ثبت منبع چندپروژه‌ای از maintain-shared-knowledge استفاده کن. قواعد محلی و دسترسی واقعی فایل‌ها را رعایت کن.
-
-پس از نصب، در چت تازهٔ Codex با یک فایل تمرینی امتحان کن. نمونهٔ دستی باید در expected/ باشد و دستیار باید بتواند مسیر واقعی آن را نشان دهد. در ChatGPT فرستادن راهنما برای همان گفت‌وگو کافی است.
+Verify installation in a fresh Codex chat with a practice file. A manually produced expected result should land in expected/ and the assistant should report its actual path. In ChatGPT, sharing the starter file applies the guidance to that conversation.

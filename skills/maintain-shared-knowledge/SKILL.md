@@ -1,21 +1,29 @@
 ---
 name: maintain-shared-knowledge
-description: برای پیدا کردن منبع مشترک پیش از درخواست مجدد فایل، یا افزودن و تصحیح منبع چندپروژه‌ای در پوشهٔ knowledge استفاده کن.
+description: Find an existing shared source before requesting a file again, or add and correct cross-project references in the knowledge folder.
 ---
 
-# پیدا کردن و نگهداری دانش مشترک
+# Find and maintain shared knowledge
 
-**جست‌وجو.** از knowledge/index.md به فهرست موضوع، سپس به شرح منبع و مسیر فایل برو. اگر چیزی پیدا نشد، متن شرح‌ها و مسیرهای بیرون از مجموعه را که فهرست معرفی کرده جست‌وجو کن. بازه، واحد، نسخه و سؤال‌های باز را با درخواست تطبیق بده. نتیجه را با مسیر مرجع به پروژه برگردان. دادهٔ اختصاصی یک درخواست در همان خانه باقی می‌ماند.
+Explain findings, ask questions, and report results in plain Persian in the user's chat. Preserve paths, source labels, and schema keys exactly.
 
-**پذیرش منبع.** وقتی کاربر منبعی را برای استفادهٔ مشترک می‌دهد یا می‌خواهد منبعی حفظ شود، ابتدا نسخهٔ موجود را پیدا کن. برای ورودی تازه از _inbox/ استفاده کن. هنگام ورود از یک خانهٔ کاری، اصل را حفظ کن. پس از شناخت محتوا، نسخهٔ ورودی را به پوشهٔ موضوع منتقل و نام اولیه را ثبت کن. جایگزینی مدرک قبلی با نسخهٔ تازه نیاز به تأیید مالک دارد. فایل‌های هم‌شکل دوره‌ای می‌توانند یک شرح مشترک داشته باشند.
+## Find a source
 
-**شرح کنار منبع.** نوع Dataset برای جدول، Reference برای سند و Playbook برای رویه است. کنار فایل یک Markdown با عنوان، شرح یک‌جمله‌ای، مسیر منبع از ریشهٔ knowledge، برچسب، منشأ، زمان تولید شرح و وضعیت بررسی بنویس. برای نمونهٔ ساختگی:
+Follow knowledge/index.md to the topic index, the description beside the source, and the resource itself. If needed, search descriptions and the external folders listed in the root index. Check period, units, version, and open questions against the request. Return the reference path to the project. Keep request-specific data in its own workspace.
+
+## Add a source
+
+When the user supplies a source for shared use or asks to retain one, search for an existing version first. Stage new material in _inbox/. Preserve the original when importing from another working folder. After inspecting the content, move the staged file to its topic and record the original name. Obtain the owner's approval before replacing existing evidence. Periodic files with the same structure may share a description.
+
+## Describe the source
+
+Use Dataset for tabular data, Reference for a document, and Playbook for a procedure. Maintain a Markdown description beside the file with a title, one-sentence summary, resource path relative to the knowledge root, tags, provenance, description generation time, and review status. Example using fictional data:
 
 ```yaml
 ---
 type: Dataset
-title: فهرست خرید هفتگی
-description: هر سطر یک قلم خرید با تعداد و مبلغ کل آن است.
+title: Weekly shopping list
+description: Each row gives the quantity and total cost of one item.
 resource: /shopping/shopping_week_01.csv
 tags: [shopping]
 status: draft
@@ -24,6 +32,8 @@ sources: [{ id: file, resource: /shopping/shopping_week_01.csv }]
 ---
 ```
 
-برای جدول، معنی یک ردیف، نام و نوع و واحد هر ستون، شیت‌ها، ردیف عنوان، جمع‌ها، بازه، تقویم و کدهای دارای صفر ابتدایی را از خود فایل بررسی کن. برای سند، نسخه، زبان و مسیر بخش‌های مهم را بنویس. مثال‌ها ساختگی باشند. مجهولات را ثبت کن. تا زمان تأیید واقعیِ شخص، شرح را تأییدشده معرفی نکن. اصلاح محتوایی تاریخ تولید را تازه می‌کند و تأیید قبلی را باید نسبت به آن سنجید.
+For tables, inspect the row grain, columns, types, units, sheets, header rows, totals, period, calendar, and codes with leading zeros. For documents, record version, language, and where to find important sections. Use synthetic examples. Record unknowns and claim human verification only after actual confirmation. On a substantive edit, update the generation time and reassess any earlier verification.
 
-**قابلیت پیدا شدن.** در پوشهٔ موضوع یک index.md با لینک نسبی به شرح بگذار، موضوع را در فهرست ریشه ثبت کن و تغییر را با تاریخ در log.md بنویس. لینک‌ها، resource، شرح فایل‌های تازه و باقی‌مانده‌های _inbox/ را بررسی کن. اگر مجموعه ابزار بررسی خودش را دارد اجرا کن. در مخزن دانش، فقط مستندات مجاز را ثبت کن. فایل‌های خام خصوصی در مخزن عمومی یا سرویس بیرونی قرار نمی‌گیرند. در پایان مسیر مرجع و سؤال‌های باز را گزارش کن.
+## Make the source discoverable
+
+Link the description from the topic's index.md using a relative link. List the topic in the root index and record the dated change in log.md. Check links, resource paths, descriptions for new files, and remaining _inbox/ items. Run the bundle's own checker if available. Commit only permitted documentation to the knowledge repository. Keep private raw files off public repositories and external services. Report the reference path and open questions.
