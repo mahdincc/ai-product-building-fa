@@ -1,11 +1,22 @@
 ---
 name: manage-product-work
-description: Use Mahdi's work model to take in a request, choose a task, feature, or project, record progress, review the work, and hand it over.
+description: Use Mahdi's work model to adopt or resume an existing project, take in a new request, choose a task, feature, or project, record progress, review the work, and hand it over.
 ---
 
 # Take a request from intake to handover
 
 Explain the process, ask questions, and report results in plain Persian in the user's chat. Ask one question at a time. Keep paths, commands, and identifiers exact.
+
+## Join a project already in progress
+
+Use this route on first adoption in a populated project, including one without Git. On later visits, refresh the existing brief from changes since its last entry. Keep the current project as the home.
+
+1. Locate the intended workspace from the open folder or the user's explicit path. Read its instructions, README, plan or tickets, and folder map if present. Inspect the actual entry point, relevant tests and examples. In Git, inspect the active branch, staged and unstaged work, untracked names, and recent relevant commits. Preserve unfinished edits. In a chat with attachments alone, assess the supplied material and identify what requires local access.
+2. Reconstruct the current goal, implemented behavior, pending work, and acceptance evidence. Verify the current slice with its documented local check or a known example. Record the command and result, including pre-existing failures or a check you could not run. Distinguish implementation, passing verification, release, and human acceptance. A ticket or commit alone cannot establish all four.
+3. Reconcile what you found with this work model. Existing equivalents count: an issue can hold acceptance criteria and an existing fixture can be the manual example. Link them. Apply supported, reversible fixes now, such as correcting a stale path, recording an observed test result, documenting an existing folder convention, or filling the current brief from evidence. Create a brief only if no existing record serves that purpose. Keep original input files, working paths, local conventions, and user edits intact. Do not invent intent or mark an unverified item complete. Ask before a destructive migration or a product decision only the owner can make.
+4. Choose the next unfinished, unblocked slice from the user's current request or agreed plan. Resume at the first missing step: clarify an unresolved requirement, capture a settled specification, implement the agreed ticket, or verify existing work. Carry that step through within the authorized scope. If competing directions would lead to different product decisions, ask one focused question in Persian. Update the same record with evidence, repairs, and the next step so repeating adoption does not duplicate documents, tickets, or completed work.
+
+## Take in new work and manage delivery
 
 1. Read existing files and decisions first. Learn how the user does the work today, who does it, which tools they use, how often they do it, and how long it takes. Ask for a worked example and agree on how to check the result.
 2. Give the request a home. A one-off deliverable belongs in a task under `tasks/<CODE>-NNN-<topic>/`. Allocate the next number above the highest in the shared list and never recycle one. For a feature, keep the request and its data in the task and link to the product ticket and branch. Start an independently maintained product in `projects/<name>/` with its own Git repository. When promoting a task, record the destination of transferred files and link the original brief to the project. Changing status leaves the folder in place.
